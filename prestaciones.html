@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestaciones sociales - Colaboral Plus</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="calculadora.html">Calculadora</a>
+    <a href="prestaciones.html">Prestaciones</a>
+    <a href="objetivo.html">Objetivo</a>
+    <a href="legislacion.html">Legislación</a>
+    <a href="ayuda.html">Ayuda</a>
+</nav>
+
+<h1>Calculadora de Prestaciones Sociales</h1>
+
+<div class="container">
+
+    <label for="salarioPrestaciones">Salario mensual (COP):</label>
+    <input
+        type="number"
+        id="salarioPrestaciones"
+        min="1"
+        placeholder="Ejemplo: 2000000"
+    >
+
+    <label for="auxilioPrestaciones">Auxilio de transporte (COP):</label>
+    <input
+        type="number"
+        id="auxilioPrestaciones"
+        min="0"
+        value="0"
+    >
+
+    <label for="diasTrabajados">Días trabajados:</label>
+    <input
+        type="number"
+        id="diasTrabajados"
+        min="1"
+        max="360"
+        placeholder="Máximo 360 días"
+    >
+
+    <button type="button" onclick="calcularPrestaciones()">
+        Calcular prestaciones
+    </button>
+
+    <button type="button" class="boton-limpiar" onclick="limpiarPrestaciones()">
+        Limpiar
+    </button>
+
+    <div id="resultadoPrestaciones" class="resultado-prestaciones"></div>
+
+    <p class="nota-legal">
+        Estos resultados son estimaciones educativas y no constituyen
+        asesoría laboral, jurídica ni contable.
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

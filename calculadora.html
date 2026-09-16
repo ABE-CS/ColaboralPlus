@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora - Colaboral Plus</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="calculadora.html">Calculadora</a>
+    <a href="prestaciones.html">Prestaciones</a>
+    <a href="objetivo.html">Objetivo</a>
+    <a href="legislacion.html">Legislación</a>
+    <a href="ayuda.html">Ayuda</a>
+</nav>
+
+<h1>Calculadora de Nómina</h1>
+
+<div class="container">
+
+    <label>Salario mensual (COP):</label>
+    <input type="number" id="salario">
+
+    <label>Horas extras:</label>
+    <input type="number" id="horasExtras">
+
+    <label>Valor por hora extra:</label>
+    <input type="number" id="valorHoraExtra">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <h3 id="resultado"></h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
