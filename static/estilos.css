@@ -1,0 +1,415 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #eef2f3, #8e9eab);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+}
+
+.intro {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 95%;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+#resultado {
+    margin-top: 20px;
+    text-align: left;
+    font-size: 14px;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 5px;
+}
+.menu {
+    background-color: #2c3e50;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #27ae60;
+}
+
+.legislacion-container {
+    width: min(850px, calc(100% - 40px));
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.actualizacion {
+    text-align: center;
+    color: #555;
+}
+
+.aviso-legal,
+.tarjeta-legal,
+.fuentes-oficiales {
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+.aviso-legal {
+    background-color: #fff4d6;
+    border-left: 5px solid #f39c12;
+}
+
+.tarjeta-legal {
+    background-color: #f7f9fa;
+    border-left: 5px solid #27ae60;
+}
+
+.fuentes-oficiales {
+    background-color: #eaf2f8;
+    border-left: 5px solid #2980b9;
+}
+
+.legislacion-container a {
+    color: #1769aa;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: calc(100% - 30px);
+        box-sizing: border-box;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 6px 8px;
+    }
+}
+
+.resultado-prestaciones {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.mensaje-exito {
+    background-color: #eafaf1;
+    border-left: 5px solid #27ae60;
+    color: #1e5631;
+}
+
+.mensaje-error {
+    background-color: #fdecea;
+    border-left: 5px solid #e74c3c;
+    color: #922b21;
+}
+
+.boton-limpiar {
+    background-color: #7f8c8d;
+}
+
+.boton-limpiar:hover {
+    background-color: #616a6b;
+}
+
+.nota-legal {
+    margin-top: 20px;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* USER REGISTRATION */
+
+.registration-page {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e8eef2, #a9bac7);
+    font-family: Arial, sans-serif;
+    color: #203a52;
+}
+
+.registration-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 20px;
+    background-color: #293f54;
+}
+
+.registration-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.registration-nav a:hover {
+    color: #29b765;
+    transform: translateY(-2px);
+}
+
+.registration-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 20px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+.registration-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+.registration-header h1 {
+    margin: 0 0 10px;
+    font-size: 38px;
+    color: #203a52;
+}
+
+.registration-header p {
+    margin: 0;
+    font-size: 17px;
+    color: #647484;
+}
+
+.registration-container {
+    display: flex;
+    justify-content: center;
+    padding: 45px 20px;
+}
+
+.registration-card {
+    width: 100%;
+    max-width: 760px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(32, 58, 82, 0.20);
+}
+
+.registration-card h2 {
+    margin: 0;
+    text-align: center;
+    font-size: 30px;
+    color: #203a52;
+}
+
+.registration-description {
+    margin: 10px 0 30px;
+    text-align: center;
+    color: #697987;
+}
+
+.registration-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.registration-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.registration-field label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #203a52;
+}
+
+.registration-field input,
+.registration-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 2px solid #d5dde3;
+    border-radius: 9px;
+    background-color: #f8fafb;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.registration-field input:focus,
+.registration-field select:focus {
+    border-color: #29b765;
+    box-shadow: 0 0 0 4px rgba(41, 183, 101, 0.15);
+}
+
+.registration-full {
+    grid-column: 1 / -1;
+}
+
+.registration-button {
+    grid-column: 1 / -1;
+    padding: 16px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #28b463, #159447);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.registration-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(21, 148, 71, 0.30);
+}
+
+@media (max-width: 650px) {
+    .registration-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .registration-header h1 {
+        font-size: 30px;
+    }
+
+    .registration-card {
+        padding: 25px;
+    }
+
+    .registration-form {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-full,
+    .registration-button {
+        grid-column: 1;
+    }
+}
+
+/* LIGHT REGISTRATION HEADER */
+
+.registration-header {
+    background: linear-gradient(135deg, #ffffff, #eaf3f8) !important;
+}
+
+.registration-header h1 {
+    width: auto !important;
+    margin: 0 0 10px !important;
+    padding: 0 !important;
+    background: transparent !important;
+    color: #1f4f78 !important;
+    box-shadow: none !important;
+}
+
+.registration-header p {
+    background: transparent !important;
+    color: #526979 !important;
+}
+
+.boton-registro {
+    display: block;
+    margin-top: 15px;
+    padding: 16px;
+    border-radius: 7px;
+    background-color: #245680;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.boton-registro:hover {
+    background-color: #183d5c;
+    transform: translateY(-2px);
+}
+
+.enlace-registro {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.enlace-registro .boton-registro {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 15px 0 0;
+    padding: 16px;
+    border: none;
+    border-radius: 7px;
+    background-color: #285f8d;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}

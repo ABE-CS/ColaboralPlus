@@ -12,14 +12,19 @@ function calcular() {
         document.getElementById("valorHoraExtra").value
     );
 
-    if (isNaN(salario)) {
-        document.getElementById("resultado").innerHTML =
-            "Por favor ingresa un salario válido";
-        return;
-    }
+    if (isNaN(salario) || salario <= 0) {
+    document.getElementById("resultado").innerHTML =
+        "Por favor ingresa un salario válido mayor que cero";
+    return;
+}
 
     if (isNaN(horasExtras)) horasExtras = 0;
     if (isNaN(valorHoraExtra)) valorHoraExtra = 0;
+    if (horasExtras < 0) {
+    document.getElementById("resultado").innerHTML =
+        "Las horas extras no pueden ser negativas.";
+    return;
+}
 
     // 💰 Valor horas extras
     let pagoExtras = horasExtras * valorHoraExtra;
@@ -72,14 +77,10 @@ function calcularPrestaciones() {
     );
 
     if (isNaN(salario) || salario <= 0) {
-        resultado.innerHTML =
-            "Por favor, ingresa un salario válido mayor que cero.";
-
-        resultado.className =
-            "resultado-prestaciones mensaje-error";
-
-        return;
-    }
+    document.getElementById("resultado").innerHTML =
+        "Por favor ingresa un salario válido mayor que cero";
+    return;
+}
 
     if (isNaN(auxilio) || auxilio < 0) {
         resultado.innerHTML =
