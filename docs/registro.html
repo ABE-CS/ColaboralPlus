@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registro de usuario</title>
+
+    <link rel="stylesheet"
+          href="estilos.css">
+</head>
+
+<body class="registration-page">
+
+    <nav class="registration-nav">
+        <a href="index.html">Inicio</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="prestaciones.html">Prestaciones</a>
+        <a href="objetivo.html">Objetivo</a>
+        <a href="legislacion.html">Legislación</a>
+        <a href="ayuda.html">Ayuda</a>
+    </nav>
+
+    <header class="registration-header">
+
+        <img
+            src="img/logo.png"
+            alt="Logo Colaboral Plus"
+            class="registration-logo"
+        >
+
+        <div>
+            <h1>Registro de usuario</h1>
+            <p>Vista demostrativa del registro de usuario.</p>
+        </div>
+
+    </header>
+
+    <main class="registration-container">
+
+        <section class="registration-card">
+
+            <h2>Información personal</h2>
+            <p class="registration-description">
+                Formulario de muestra. No ingreses datos personales reales. El registro requiere un servidor y está deshabilitado.
+            </p>
+
+            <form class="registration-form" onsubmit="return false;">
+<fieldset disabled style="display:contents">
+
+                <div class="registration-field">
+                    <label for="nombres">Nombres</label>
+                    <input
+                        type="text"
+                        id="nombres"
+                        name="nombres"
+                        placeholder="Escribe tus nombres"
+                        required
+                    >
+                </div>
+
+                <div class="registration-field">
+                    <label for="apellidos">Apellidos</label>
+                    <input
+                        type="text"
+                        id="apellidos"
+                        name="apellidos"
+                        placeholder="Escribe tus apellidos"
+                        required
+                    >
+                </div>
+
+                <div class="registration-field">
+                    <label for="tipo_documento">
+                        Tipo de documento
+                    </label>
+
+                    <select
+                        id="tipo_documento"
+                        name="tipo_documento"
+                        required
+                    >
+                        <option value="">Seleccione una opción</option>
+                        <option value="CC">
+                            Cédula de ciudadanía
+                        </option>
+                        <option value="CE">
+                            Cédula de extranjería
+                        </option>
+                        <option value="PP">
+                            Pasaporte
+                        </option>
+                    </select>
+                </div>
+
+                <div class="registration-field">
+                    <label for="numero_documento">
+                        Número de documento
+                    </label>
+
+                    <input
+                        type="text"
+                        id="numero_documento"
+                        name="numero_documento"
+                        placeholder="Escribe tu documento"
+                        required
+                    >
+                </div>
+
+                <div class="registration-field registration-full">
+                    <label for="correo">Correo electrónico</label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        required
+                    >
+                </div>
+
+                <div class="registration-field registration-full">
+                    <label for="contrasena">Contraseña</label>
+
+                    <input
+                        type="password"
+                        id="contrasena"
+                        name="contrasena"
+                        placeholder="Crea una contraseña"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="registration-button">
+    Crear cuenta
+</button>
+            </fieldset>
+</form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
